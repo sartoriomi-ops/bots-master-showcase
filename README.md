@@ -64,8 +64,7 @@ Architecture: wiki-first with shared state. Each bot follows a three-folder mode
 
 ## 📂 Repo structure
 bots-master-showcase/
-├── wiki/              # Architecture decisions and bot specs
-├── docs/              # Setup guides and API references
+├── ARCHITECTURE.md    # System architecture and design decisions
 └── README.md
 
 ---
