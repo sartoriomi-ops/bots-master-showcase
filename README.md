@@ -2,11 +2,11 @@
 
 # 🤖 Bots Master Showcase
 
-**An 8-bot automation system for content, job search, and productivity.**
+**A 6-bot automation system for content, job search, and productivity.**
 
 ![Status](https://img.shields.io/badge/Status-Architecture%20Phase-yellow?style=for-the-badge)
-![Bots](https://img.shields.io/badge/Bots%20Planned-8-blue?style=for-the-badge)
-![Built](https://img.shields.io/badge/Built-0%20of%208-lightgrey?style=for-the-badge)
+![Bots](https://img.shields.io/badge/Bots%20Planned-6-blue?style=for-the-badge)
+![Built](https://img.shields.io/badge/Built-0%20of%206-lightgrey?style=for-the-badge)
 
 ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white)
@@ -30,14 +30,12 @@ Every architecture decision is documented before any code is written.
 
 | # | Bot | Purpose | Status |
 |:---:|---|---|:---:|
-| 1 | **Job Bot** | Scan job boards, score listings, notify via Telegram | 🟡 Week 1 |
+| 1 | **Job Bot** | Scan job boards, score listings, notify via Telegram | ⚪ Scoped |
 | 2 | **Content Scout** | Find trending topics and news angles for content brands | ⚪ Scoped |
 | 3 | **Interviewer** | Generate role-specific interview prep questions | ⚪ Scoped |
 | 4 | **Article Machine** | Draft long-form content from outlines | ⚪ Scoped |
 | 5 | **Social Media** | Adapt content across platforms and formats | ⚪ Scoped |
 | 6 | **IG Replies** | Auto-draft Instagram comment replies | ⚪ Scoped |
-| 7 | **Gmail Sorter** | Classify and prioritize inbox | ⚪ Scoped |
-| 8 | **Finance Analyzer** | Parse bank data and track spending | ⚪ Scoped |
 
 > 🟢 Live  🟡 In progress  ⚪ Scoped
 
@@ -45,18 +43,18 @@ Every architecture decision is documented before any code is written.
 
 ## 🏗️ How it works
 
-Architecture: wiki-first with shared state. Each bot follows a three-folder model (raw → wiki → outputs). Every bot reads three shared context files before running: voice document, banned words list, and brand rules. This keeps output consistent across all 8 bots without duplicating rules per scenario.
+Architecture: wiki-first with shared state. Each bot follows a three-folder model (raw → wiki → outputs). Every bot reads three shared context files before running: voice document, banned words list, and brand rules. This keeps output consistent across all 6 bots without duplicating rules per scenario.
 
 ---
 
 ## 🗺️ Roadmap
 
-- [x] Define all 8 bot scopes
-- [x] Lock architecture decisions in wiki
+- [ ] Define all 6 bot scopes
+- [ ] Lock architecture decisions in wiki
 - [x] Choose stack (Claude API + Make.com + Notion + Telegram)
 - [ ] Build Job Bot (Week 1 priority)
 - [ ] Build Content Scout
-- [ ] Build remaining 6 bots
+- [ ] Build remaining 4 bots
 - [ ] Integration testing across all bots
 - [ ] Full system documentation
 
@@ -64,9 +62,8 @@ Architecture: wiki-first with shared state. Each bot follows a three-folder mode
 
 ## 📂 Repo structure
 bots-master-showcase/
-├── wiki/              # Architecture decisions and bot specs
-├── docs/              # Setup guides and API references
-└── README.md
+├── README.md
+└── ARCHITECTURE.md
 
 ---
 
