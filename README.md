@@ -52,7 +52,7 @@ Architecture: wiki-first with shared state. Each bot follows a three-folder mode
 ## 🗺️ Roadmap
 
 - [x] Define all 8 bot scopes
-- [x] Lock architecture decisions in wiki
+- [x] Lock architecture decisions in ARCHITECTURE.md
 - [x] Choose stack (Claude API + Make.com + Notion + Telegram)
 - [ ] Build Job Bot (Week 1 priority)
 - [ ] Build Content Scout
@@ -64,8 +64,7 @@ Architecture: wiki-first with shared state. Each bot follows a three-folder mode
 
 ## 📂 Repo structure
 bots-master-showcase/
-├── wiki/              # Architecture decisions and bot specs
-├── docs/              # Setup guides and API references
+├── ARCHITECTURE.md    # Wiki-first shared-state architecture
 └── README.md
 
 ---
