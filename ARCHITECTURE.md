@@ -57,7 +57,7 @@ Each bot uses the right-sized model for its task.
 | Task type | Model tier | Examples |
 |---|---|---|
 | Content generation, nuanced writing | Capable model | Article Machine, Social Media |
-| Classification, scraping, sorting | Fast lightweight model | Gmail Sorter, Content Scout |
+| Classification, scraping, sorting | Fast lightweight model | IG Replies, Content Scout |
 
 This keeps quality high on creative work and costs low on repetitive tasks.
 
